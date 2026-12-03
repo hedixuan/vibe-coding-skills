@@ -9,8 +9,6 @@ description: Design and implement game audio systems, sound effects, mixing, spa
 
 指导 Agent 把游戏音频需求转化为可落地、可调试、可验收的设计与实现。重点不是堆砌音频术语，而是让声音服务于玩法反馈、信息传达、空间感和情绪节奏。
 
-本技能吸收了《Vibe知识大赏——游戏音效篇》中的核心内容：Pitch Shift、Audio Pool、Audio Ducking、Spatial Audio、Adaptive Music，以及合成音与采样音的选择、资源预加载、浏览器音频解锁、无缝循环和后台音频管理。
-
 ## 何时使用
 
 - 新增或调整按钮、交互、战斗、技能、命中、受击、奖励、环境等音效。
